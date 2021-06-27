@@ -1,7 +1,7 @@
 ## page1 
 
 #### MRD1：项目展示能力
-**MON-F组** ***姚卓凡***已完成演讲
+**MON-F组** 已完成演讲
 
 小组已完成项目[市场需求文档MRD](https://github.com/AliceZING/App_MRD.github.io/)
 
