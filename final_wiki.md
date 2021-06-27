@@ -1,4 +1,4 @@
-## page1 市场需求文档MRD
+## page1 
 
 #### MRD1：项目展示能力
 **MON-F组** ***姚卓凡***已完成演讲
@@ -14,7 +14,7 @@
   - “提交”共20条[链接](https://github.com/AliceZING/App_MRD.github.io/issues?q=is%3Aissue+is%3Aclosed)
 
 
-## page2 产品文档PRD
+## page2 
 
 #### PRD1：理论加值
 
@@ -49,7 +49,7 @@
 
 
 
-## page3 界面&交互设计
+## page3
 
 #### axure1: 动态面板、全局变量使用
 ***完成第一条要求***
